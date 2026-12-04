@@ -137,4 +137,3 @@ function detect(data,w,h,n,k){
 const api={W,H,marks,layout,pdf,detect,homography};
 if(typeof module!=='undefined')module.exports=api;else root.OMR=api;
 })(typeof window!=='undefined'?window:globalThis);
-
