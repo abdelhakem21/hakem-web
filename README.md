@@ -1,1 +1,0 @@
-HAKEM GRADE web version
