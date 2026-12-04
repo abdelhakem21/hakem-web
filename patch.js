@@ -270,4 +270,3 @@ box.querySelector('.revName').value=r.student;box.querySelector('.revId').value=
 }
 const origRows=exportRows;exportRows=function(){let rows=origRows();rows[0].splice(1,0,'رقم الطالب');rows[0].push('حالة المراجعة','ملف الصورة','صورة الأصل محفوظة في التطبيق');for(let i=1;i<rows.length;i++){rows[i].splice(1,0,results[i-1].studentId||'');rows[i].push(results[i-1].reviewRequired?'مبدئي - يحتاج مراجعة':'تمت المراجعة',results[i-1].sourceFile||'',results[i-1].hasPhoto?'نعم':'لا');}return rows;};
 })();
-
